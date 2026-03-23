@@ -1,0 +1,33 @@
+{
+  "data": [
+    {
+      "season": 2026,
+      "status": "Scheduled",
+      "timeVenueUTC": "19:00:00",
+      "dateVenue": "2026-04-10",
+      "stadium": "National Stadium",
+      "homeTeam": {
+        "name": "Legia Warszawa",
+        "officialName": "Legia Warszawa",
+        "slug": "legia-warszawa",
+        "abbreviation": "LEG",
+        "teamCountryCode": "POL"
+      },
+      "awayTeam": {
+        "name": "Lech Poznan",
+        "officialName": "Lech Poznan",
+        "slug": "lech-poznan",
+        "abbreviation": "LPO",
+        "teamCountryCode": "POL"
+      },
+      "stage": {
+        "id": "round-1",
+        "name": "Round 1",
+        "ordering": 1
+      },
+      "sport": "Football",
+      "originCompetitionId": "custom:league",
+      "originCompetitionName": "Completely Custom League Name"
+    }
+  ]
+}
