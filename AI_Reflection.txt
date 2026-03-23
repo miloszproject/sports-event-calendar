@@ -1,0 +1,30 @@
+AI Reflection
+
+I used AI as a support tool during the development of this project, mainly to speed up exploration, improve structure, and generate realistic starting points for sample data. I did not use AI as a replacement for understanding or decision-making.
+
+Where AI helped:
+
+1. Sample and seed data
+- AI helped me generate realistic examples of sports-related data such as competitions, teams, stages, seasons, and events.
+- This was useful when preparing seed data and thinking through import scenarios.
+- I still reviewed and adjusted the generated data so it matched the domain model and project requirements.
+
+2. Project structure and organization
+- AI helped me compare ways of structuring a full-stack project with backend, frontend, database migrations, and tests.
+- It was useful as a brainstorming tool for separating responsibilities between controllers, services, repositories, DTOs, and frontend pages.
+- I kept only the ideas that matched my own architecture and coding style.
+
+3. Implementation support
+- AI helped me think through selected coding problems, especially around validation and handling structured sports data.
+- In particular, it was useful for exploring approaches before implementation.
+
+How I verified and improved AI output:
+
+- I compared all suggestions with the assignment requirements and my own domain model.
+- I rewrote suggestions that were too generic or did not fit the application structure.
+- I validated the final implementation through manual testing and existing automated tests in the project.
+- I made sure I could explain the final solution, including the database design, backend flow, and frontend behavior, in my own words.
+
+Summary:
+
+AI was useful for speed, idea generation, and learning support. The final architecture, implementation decisions, validation, and review were my responsibility.
